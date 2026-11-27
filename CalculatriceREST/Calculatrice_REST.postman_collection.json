@@ -1,0 +1,163 @@
+{
+  "info": {
+    "name": "TP3 - Calculatrice REST (Amine Mefteh)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Addition",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/CalculatriceREST/api/calcul/addition?a=5&b=3",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "CalculatriceREST",
+            "api",
+            "calcul",
+            "addition"
+          ],
+          "query": [
+            {
+              "key": "a",
+              "value": "5"
+            },
+            {
+              "key": "b",
+              "value": "3"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Soustraction",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/CalculatriceREST/api/calcul/soustraction?a=10&b=4",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "CalculatriceREST",
+            "api",
+            "calcul",
+            "soustraction"
+          ],
+          "query": [
+            {
+              "key": "a",
+              "value": "10"
+            },
+            {
+              "key": "b",
+              "value": "4"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Multiplication",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/CalculatriceREST/api/calcul/multiplication?a=6&b=7",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "CalculatriceREST",
+            "api",
+            "calcul",
+            "multiplication"
+          ],
+          "query": [
+            {
+              "key": "a",
+              "value": "6"
+            },
+            {
+              "key": "b",
+              "value": "7"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Division",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/CalculatriceREST/api/calcul/division?a=20&b=4",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "CalculatriceREST",
+            "api",
+            "calcul",
+            "division"
+          ],
+          "query": [
+            {
+              "key": "a",
+              "value": "20"
+            },
+            {
+              "key": "b",
+              "value": "4"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Division par zéro (erreur)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/CalculatriceREST/api/calcul/division?a=5&b=0",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "CalculatriceREST",
+            "api",
+            "calcul",
+            "division"
+          ],
+          "query": [
+            {
+              "key": "a",
+              "value": "5"
+            },
+            {
+              "key": "b",
+              "value": "0"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
